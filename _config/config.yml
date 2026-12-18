@@ -22,4 +22,4 @@ SilverShop\CardCache\ProductCardCacheExtension:
   # tile. cache_ttl is only a time backstop for drift the fingerprint cannot observe; 0 = none. An
   # hourly WarmProductCardsTask (cron/queuedjob) keeps the baked baseline fresh for unviewed pages.
   cache_ttl: 0
-  card_template: 'SilverShop/Storefront/Includes/ProductCard'
+  card_template: 'SilverShop/Storefront/Card/ProductCard'

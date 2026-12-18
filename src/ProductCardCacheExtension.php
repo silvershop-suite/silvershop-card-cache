@@ -55,7 +55,7 @@ class ProductCardCacheExtension extends Extension
      *  (a backstop for drift the fingerprint cannot see). 0 = no time limit. */
     private static int $cache_ttl = 0;
 
-    private static string $card_template = 'SilverShop/Storefront/Includes/ProductCard';
+    private static string $card_template = 'SilverShop/Storefront/Card/ProductCard';
 
     /** Sentinel for the default/anonymous variant. Must be non-empty: a Varchar nullifies '' to NULL,
      *  which both breaks equality lookups and defeats the (ProductID, Variant) unique index. */
